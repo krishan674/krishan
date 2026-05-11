@@ -1,0 +1,212 @@
+import React from "react";
+
+export default function AuditMaster() {
+  const chapters = [
+    "Introduction of Auditing",
+    "Auditing Standards",
+    "Internal Control",
+    "Audit Planning",
+    "Audit Documentation",
+    "Internal Audit",
+    "Audit Evidence",
+    "Verification",
+    "Audit Report",
+    "Audit Programme",
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-black via-purple-950 to-slate-900 text-white">
+
+      {/* Navbar */}
+      <nav className="flex justify-between items-center px-8 py-5 backdrop-blur-lg bg-white/10 border-b border-white/10 sticky top-0 z-50">
+        <h1 className="text-3xl font-extrabold text-pink-400">
+          Audit Master
+        </h1>
+
+        <button className="bg-pink-500 hover:bg-pink-600 transition px-5 py-2 rounded-xl font-semibold">
+          Download PDF
+        </button>
+      </nav>
+
+      {/* Hero */}
+      <section className="text-center py-24 px-6">
+        <h1 className="text-6xl md:text-7xl font-black mb-6 leading-tight">
+          Audit Master
+        </h1>
+
+        <p className="text-2xl text-purple-200 font-semibold">
+          Auditing Notes by மருதலிங்கம் பிரஷாந்தன் Sir
+        </p>
+
+        <p className="max-w-3xl mx-auto mt-6 text-lg text-gray-300 leading-8">
+          Complete Tamil Auditing Notes with Chapter Wise Learning,
+          Important Questions, Exam Preparation & Professional Study Materials.
+        </p>
+
+        <div className="mt-10 flex justify-center gap-5 flex-wrap">
+          <button className="bg-pink-500 hover:scale-105 transition-all px-8 py-4 rounded-2xl text-lg font-bold shadow-2xl">
+            Start Learning
+          </button>
+
+          <button className="border border-purple-400 hover:bg-purple-700/30 transition-all px-8 py-4 rounded-2xl text-lg font-bold">
+            View Chapters
+          </button>
+        </div>
+      </section>
+
+      {/* Search */}
+      <section className="px-6 mb-12">
+        <div className="max-w-4xl mx-auto">
+          <input
+            type="text"
+            placeholder="Search Chapters..."
+            className="w-full p-5 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-xl outline-none text-lg"
+          />
+        </div>
+      </section>
+
+      {/* Chapters */}
+      <section className="px-6 py-10">
+        <div className="max-w-7xl mx-auto">
+
+          <h2 className="text-4xl font-bold mb-12 text-center text-purple-300">
+            Chapter Wise Notes
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            {chapters.map((chapter, index) => (
+              <div
+                key={index}
+                className="bg-white/10 backdrop-blur-xl border border-white/10 rounded-3xl p-8 hover:-translate-y-2 hover:border-pink-400 transition-all duration-300 shadow-2xl"
+              >
+                <div className="text-5xl font-black text-pink-400 mb-4">
+                  {String(index + 1).padStart(2, "0")}
+                </div>
+
+                <h3 className="text-2xl font-bold mb-4">
+                  {chapter}
+                </h3>
+
+                <p className="text-gray-300 leading-7 mb-6">
+                  Learn important auditing concepts, theory notes,
+                  explanations, and exam-focused materials.
+                </p>
+
+                <button className="w-full bg-gradient-to-r from-pink-500 to-purple-600 py-3 rounded-2xl font-bold text-lg hover:scale-105 transition-all">
+                  Open Chapter
+                </button>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="px-6 py-20">
+        <div className="max-w-7xl mx-auto">
+
+          <h2 className="text-4xl font-bold text-center mb-14 text-pink-300">
+            Website Features
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            {[
+              "Tamil Notes",
+              "PDF Download",
+              "Important Questions",
+              "Mobile Responsive",
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="bg-gradient-to-br from-purple-700/30 to-pink-500/20 p-8 rounded-3xl border border-white/10 text-center backdrop-blur-xl shadow-2xl"
+              >
+                <h3 className="text-2xl font-bold mb-4">
+                  {item}
+                </h3>
+
+                <p className="text-gray-300">
+                  Professional educational experience with smooth modern UI.
+                </p>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* About Author */}
+      <section className="px-6 py-20">
+        <div className="max-w-5xl mx-auto bg-white/10 backdrop-blur-xl border border-white/10 rounded-3xl p-10 shadow-2xl">
+
+          <h2 className="text-4xl font-bold mb-8 text-pink-400">
+            About The Author
+          </h2>
+
+          <p className="text-lg leading-9 text-gray-200">
+            இந்த Auditing Notes-ஐ உருவாக்கியவர்
+            <span className="text-pink-400 font-bold">
+              {" "}மருதலிங்கம் பிரஷாந்தன் Sir
+            </span>.
+            மாணவர்கள் Auditing concepts-ஐ எளிதாக புரிந்துகொள்ள
+            chapter-wise professional learning format-ல் இந்த notes
+            உருவாக்கப்பட்டுள்ளன.
+          </p>
+
+        </div>
+      </section>
+
+      {/* Important Questions */}
+      <section className="px-6 py-20">
+        <div className="max-w-7xl mx-auto">
+
+          <h2 className="text-4xl font-bold text-center mb-14 text-purple-300">
+            Important Questions
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            {[
+              "What is Auditing?",
+              "Explain Internal Control System",
+              "Difference between Audit & Investigation",
+              "What are Audit Evidences?",
+            ].map((question, index) => (
+              <div
+                key={index}
+                className="bg-white/10 border border-white/10 rounded-3xl p-8 backdrop-blur-xl shadow-xl"
+              >
+                <h3 className="text-2xl font-bold text-pink-300 mb-4">
+                  Q{index + 1}
+                </h3>
+
+                <p className="text-lg text-gray-200">
+                  {question}
+                </p>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-white/10 py-10 text-center text-gray-400">
+        <h2 className="text-2xl font-bold text-pink-400 mb-3">
+          Audit Master
+        </h2>
+
+        <p>
+          Designed for Tamil Medium Auditing Students
+        </p>
+
+        <p className="mt-2">
+          Credits: மருதலிங்கம் பிரஷாந்தன் Sir
+        </p>
+      </footer>
+
+    </div>
+  );
+}
